@@ -1,6 +1,6 @@
 Hello, I'm [Akech](https://akechsmith.github.io/). 
 
-<h4 align="left">Connect with Me</h4>
+<!-- <h4 align="left">Connect with Me</h4> -->
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:akdauatem@gmail.com)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/akech-atem)&nbsp;
